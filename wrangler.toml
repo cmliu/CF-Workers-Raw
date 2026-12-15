@@ -1,4 +1,4 @@
-name = "cf-workers-raw"
+name = "raw"
 main = "_worker.js"
-compatibility_date = "2025-08-18"
+compatibility_date = "2026-12-15"
 keep_vars = true
